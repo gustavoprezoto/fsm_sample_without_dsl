@@ -1,4 +1,3 @@
-use crate::fsm::core::State::{Idle, PrintingReport, Selling};
 use rust_fsm::StateMachineImpl;
 
 #[derive(Debug, Clone)]
